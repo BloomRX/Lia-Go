@@ -59,3 +59,7 @@ Não contradiga decisões confirmadas para simplificar a implementação. Se hou
 - Usar valores monetários decimais exatos (centavos/unidades mínimas), nunca ponto flutuante binário como fonte oficial de dinheiro.
 - Datas e horários devem ter fuso explícito quando relevante.
 - Nenhuma ação destrutiva ou irreversível sem confirmação e explicação dos impactos.
+
+## Encerramento e retenção
+
+Aplique “Git como fonte de verdade e retenção mínima” em `BloomRX/Lia-AgentHub/AGENTS.md` na preparação e no encerramento de cada missão.
